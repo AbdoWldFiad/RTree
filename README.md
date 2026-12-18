@@ -30,7 +30,7 @@ RTree prints directory trees with optional file sizes, Unix-style permissions, a
 ### Clone
 
 ```bash
-git clone https://github.com/yourusername/rtree.git
+git clone https://github.com/AbdoWldFiad/RTree.git
 cd rtree
 ```
 
